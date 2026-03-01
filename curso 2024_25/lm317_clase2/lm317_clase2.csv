@@ -1,0 +1,10 @@
+"Id";"Identificador";"Huella";"Cantidad";"Identificación";"Suministrador y ref";
+1;"D2,D1";"D_SMA";2;"1N4001";;;
+2;"C3";"CP_Elec_4x5.4";1;"1uF";;;
+3;"U1";"TO-252-2";1;"LM317_TO-252";;;
+4;"J1";"TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal";1;"Entrada";;;
+5;"R1";"R_1206_3216Metric";1;"240R";;;
+6;"RV2";"Potentiometer_Bourns_3296W_Vertical";1;"5K";;;
+7;"J2";"TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal";1;"Salida";;;
+8;"C2";"CP_Elec_6.3x5.8";1;"10uF";;;
+9;"C1";"C_1206_3216Metric";1;"0.1uF";;;

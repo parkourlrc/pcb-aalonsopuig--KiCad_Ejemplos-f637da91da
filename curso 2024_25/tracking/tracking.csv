@@ -1,0 +1,8 @@
+"Id";"Identificador";"Huella";"Cantidad";"Identificación";"Suministrador y ref";
+1;"U2";"DIP-8_W7.62mm_LongPads";1;"LS141";;;
+2;"U1";"TO-92_Inline";1;"L78L05_TO92";;;
+3;"R2,R1";"R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal";2;"4.7K";;;
+4;"Q1";"TO-220-3_Vertical";1;"2N6124";;;
+5;"J2,J1";"TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal";2;"Screw_Terminal_01x03";;;
+6;"C2";"C_Disc_D5.0mm_W2.5mm_P2.50mm";1;"0.1uF";;;
+7;"C1";"C_Disc_D5.0mm_W2.5mm_P2.50mm";1;"0.33uF";;;
